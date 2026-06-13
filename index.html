@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kaushilya Hotel - Premium hospitality in Fatehpur, UP. Rooms, restaurant, party hall and more." />
+  <title>Kaushilya Hotel | Fatehpur, UP</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div id="pageLoader">
+    <div class="loader-inner">
+      <div class="loader-logo">K</div>
+      <p>Kaushilya Hotel</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-brand">
+        <span class="brand-icon">K</span>
+        <span class="brand-text">Kaushilya Hotel</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#rooms" class="nav-link">Rooms</a></li>
+        <li><a href="#restaurant" class="nav-link">Restaurant</a></li>
+        <li><a href="#banquet" class="nav-link">Banquet</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="btn-book">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80" alt="Kaushilya Hotel" loading="eager" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content animate-up">
+        <span class="hero-tagline-top">Welcome to</span>
+        <h1 class="hero-title">Kaushilya Hotel</h1>
+        <p class="hero-subtitle">Experience unmatched comfort & hospitality in the heart of Fatehpur, Uttar Pradesh</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-gold">
+            <i class="fas fa-calendar-check"></i> Book Now
+          </a>
+          <a href="#rooms" class="btn btn-outline-white">
+            <i class="fas fa-compass"></i> Explore Rooms
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Rooms</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Happy Guests</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">5★</span><span class="stat-label">Rated</span></div>
+        </div>
+      </div>
+      <a href="#rooms" class="scroll-down" aria-label="Scroll down">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ROOMS -->
+    <section id="rooms" class="section">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag">Accommodation</span>
+          <h2>Rooms & Suites</h2>
+          <p>Carefully designed rooms for your comfort — whether business or leisure</p>
+        </div>
+        <div class="rooms-grid">
+
+          <article class="room-card animate-up">
+            <div class="room-img">
+              <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80" alt="Standard Room" loading="lazy" />
+              <span class="room-badge">Best Value</span>
+            </div>
+            <div class="room-body">
+              <h3>Standard Room</h3>
+              <p>Cozy and well-furnished room ideal for solo travelers and short stays.</p>
+              <ul class="room-amenities">
+                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                <li><i class="fas fa-snowflake"></i> AC</li>
+                <li><i class="fas fa-tv"></i> LED TV</li>
+                <li><i class="fas fa-bath"></i> Attached Bath</li>
+              </ul>
+              <div class="room-footer">
+                <div class="room-price"><span class="price">₹1,200</span><span class="per">/night</span></div>
+                <a href="#contact" class="btn btn-gold-sm">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card animate-up delay-1">
+            <div class="room-img">
+              <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" alt="Deluxe Room" loading="lazy" />
+              <span class="room-badge popular">Popular</span>
+            </div>
+            <div class="room-body">
+              <h3>Deluxe Room</h3>
+              <p>Spacious deluxe room with premium furnishings and city view.</p>
+              <ul class="room-amenities">
+                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                <li><i class="fas fa-snowflake"></i> AC</li>
+                <li><i class="fas fa-tv"></i> Smart TV</li>
+                <li><i class="fas fa-mug-hot"></i> Tea/Coffee</li>
+                <li><i class="fas fa-concierge-bell"></i> Room Service</li>
+              </ul>
+              <div class="room-footer">
+                <div class="room-price"><span class="price">₹2,000</span><span class="per">/night</span></div>
+                <a href="#contact" class="btn btn-gold-sm">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card animate-up delay-2">
+            <div class="room-img">
+              <img src="https://images.unsplash.com/photo-1591088398332-8596b4c8b4c4?auto=format&fit=crop&w=800&q=80" alt="Suite Room" loading="lazy" />
+              <span class="room-badge luxury">Luxury</span>
+            </div>
+            <div class="room-body">
+              <h3>Executive Suite</h3>
+              <p>Our finest accommodation — a lavish suite for the discerning guest.</p>
+              <ul class="room-amenities">
+                <li><i class="fas fa-wifi"></i> High-Speed WiFi</li>
+                <li><i class="fas fa-snowflake"></i> AC</li>
+                <li><i class="fas fa-tv"></i> Smart TV</li>
+                <li><i class="fas fa-utensils"></i> Mini Kitchen</li>
+                <li><i class="fas fa-concierge-bell"></i> 24/7 Butler</li>
+                <li><i class="fas fa-spa"></i> Jacuzzi</li>
+              </ul>
+              <div class="room-footer">
+                <div class="room-price"><span class="price">₹4,500</span><span class="per">/night</span></div>
+                <a href="#contact" class="btn btn-gold-sm">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card animate-up">
+            <div class="room-img">
+              <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=80" alt="Family Room" loading="lazy" />
+            </div>
+            <div class="room-body">
+              <h3>Family Room</h3>
+              <p>Extra-large room with twin beds — perfect for families traveling together.</p>
+              <ul class="room-amenities">
+                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                <li><i class="fas fa-snowflake"></i> AC</li>
+                <li><i class="fas fa-tv"></i> LED TV</li>
+                <li><i class="fas fa-baby"></i> Baby Cot Available</li>
+                <li><i class="fas fa-concierge-bell"></i> Room Service</li>
+              </ul>
+              <div class="room-footer">
+                <div class="room-price"><span class="price">₹2,800</span><span class="per">/night</span></div>
+                <a href="#contact" class="btn btn-gold-sm">Book</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- RESTAURANT -->
+    <section id="restaurant" class="section section-dark">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag">Dining</span>
+          <h2>Our Restaurant</h2>
+          <p>Savor authentic flavors — from traditional Indian cuisine to continental delights</p>
+        </div>
+        <div class="restaurant-layout">
+          <div class="restaurant-img animate-up">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Restaurant" loading="lazy" />
+            <div class="restaurant-timing">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Timings</strong>
+                <span>Breakfast: 7:00 AM – 10:30 AM</span>
+                <span>Lunch: 12:00 PM – 3:30 PM</span>
+                <span>Dinner: 7:00 PM – 10:30 PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="restaurant-info animate-up delay-1">
+            <h3>A Culinary Journey</h3>
+            <p>Our in-house restaurant serves freshly prepared meals using locally sourced ingredients. Whether you're craving home-style dal-roti or a continental platter, our chefs deliver every time.</p>
+            <div class="menu-grid">
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=300&q=80" alt="Dal Makhani" loading="lazy" />
+                <div class="menu-info">
+                  <span class="menu-name">Dal Makhani</span>
+                  <span class="menu-price">₹180</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1567188040759-fb8a254b5b90?auto=format&fit=crop&w=300&q=80" alt="Paneer Tikka" loading="lazy" />
+                <div class="menu-info">
+                  <span class="menu-name">Paneer Tikka</span>
+                  <span class="menu-price">₹220</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=300&q=80" alt="Veg Thali" loading="lazy" />
+                <div class="menu-info">
+                  <span class="menu-name">Special Thali</span>
+                  <span class="menu-price">₹320</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=300&q=80" alt="Biryani" loading="lazy" />
+                <div class="menu-info">
+                  <span class="menu-name">Veg Biryani</span>
+                  <span class="menu-price">₹250</span>
+                </div>
+              </div>
+            </div>
+            <a href="tel:+919236052765" class="btn btn-gold">
+              <i class="fas fa-phone-alt"></i> Reserve a Table
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANQUET -->
+    <section id="banquet" class="section">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag">Events</span>
+          <h2>Party Hall & Banquet</h2>
+          <p>Make your special occasions unforgettable with our elegant event spaces</p>
+        </div>
+        <div class="banquet-layout">
+          <div class="banquet-img animate-up">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Banquet Hall" loading="lazy" />
+          </div>
+          <div class="banquet-info animate-up delay-1">
+            <div class="banquet-stat-row">
+              <div class="banquet-stat">
+                <i class="fas fa-users"></i>
+                <span class="b-num">500+</span>
+                <span class="b-label">Capacity</span>
+              </div>
+              <div class="banquet-stat">
+                <i class="fas fa-star"></i>
+                <span class="b-num">100+</span>
+                <span class="b-label">Events Hosted</span>
+              </div>
+              <div class="banquet-stat">
+                <i class="fas fa-camera"></i>
+                <span class="b-num">3</span>
+                <span class="b-label">Halls Available</span>
+              </div>
+            </div>
+            <h3>The Perfect Venue for Every Occasion</h3>
+            <p>From intimate gatherings to grand celebrations, our versatile banquet halls are equipped with state-of-the-art facilities including sound systems, projectors, and décor support.</p>
+            <div class="event-types">
+              <span class="event-tag"><i class="fas fa-ring"></i> Weddings</span>
+              <span class="event-tag"><i class="fas fa-briefcase"></i> Corporate Events</span>
+              <span class="event-tag"><i class="fas fa-birthday-cake"></i> Birthdays</span>
+              <span class="event-tag"><i class="fas fa-graduation-cap"></i> Receptions</span>
+              <span class="event-tag"><i class="fas fa-glass-cheers"></i> Engagements</span>
+              <span class="event-tag"><i class="fas fa-laptop"></i> Conferences</span>
+            </div>
+            <div class="banquet-features">
+              <div class="bf"><i class="fas fa-check-circle"></i> In-house catering</div>
+              <div class="bf"><i class="fas fa-check-circle"></i> Décor & floral arrangement</div>
+              <div class="bf"><i class="fas fa-check-circle"></i> Parking for 100+ vehicles</div>
+              <div class="bf"><i class="fas fa-check-circle"></i> Professional AV system</div>
+            </div>
+            <a href="#contact" class="btn btn-gold">
+              <i class="fas fa-envelope"></i> Send Inquiry
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section section-dark">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag">Our Space</span>
+          <h2>Gallery</h2>
+          <p>A glimpse into the comfort and elegance of Kaushilya Hotel</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item tall animate-up">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=600&q=80" alt="Hotel Exterior" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+          <div class="gallery-item animate-up delay-1">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80" alt="Deluxe Room" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+          <div class="gallery-item animate-up delay-2">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Restaurant" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+          <div class="gallery-item wide animate-up">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Banquet Hall" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+          <div class="gallery-item animate-up delay-1">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=600&q=80" alt="Pool" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+          <div class="gallery-item animate-up delay-2">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Suite Bathroom" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+          <div class="gallery-item animate-up">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Dining" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+          <div class="gallery-item animate-up delay-1">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=600&q=80" alt="Lobby" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox">
+      <button id="lightboxClose" aria-label="Close"><i class="fas fa-times"></i></button>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag">Guest Reviews</span>
+          <h2>What Our Guests Say</h2>
+          <p>Real experiences from our valued guests</p>
+        </div>
+        <div class="testimonials-grid">
+
+          <div class="testi-card animate-up">
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testi-text">"Excellent stay! The rooms were very clean and the staff was extremely helpful. The food in the restaurant was absolutely delicious. Will definitely visit again."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">R</div>
+              <div>
+                <strong>Rahul Verma</strong>
+                <span>Allahabad, UP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card animate-up delay-1">
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testi-text">"We hosted our daughter's wedding reception here. The banquet hall was beautifully decorated and the catering was top-notch. Everything went perfectly. Highly recommended!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">S</div>
+              <div>
+                <strong>Sunita Agarwal</strong>
+                <span>Kanpur, UP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card animate-up delay-2">
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+            <p class="testi-text">"Good hotel at a great price. Central location, comfortable beds and quick check-in process. The breakfast spread was very satisfying. A reliable choice in Fatehpur."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">A</div>
+              <div>
+                <strong>Amit Gupta</strong>
+                <span>Lucknow, UP</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-dark">
+      <div class="container">
+        <div class="section-header animate-up">
+          <span class="section-tag">Get in Touch</span>
+          <h2>Contact Us</h2>
+          <p>Book a room, reserve the banquet, or simply say hello</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-info animate-up">
+            <h3>Reach Us Directly</h3>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Address</strong>
+                <span>Kaushilya Hotel, Fatehpur, Uttar Pradesh, India</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+919236052765">+91 92360 52765</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/919236052765" target="_blank" rel="noreferrer">Chat with us</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:info@kaushilya-hotel.com">info@kaushilya-hotel.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Check-in / Check-out</strong>
+                <span>Check-in: 12:00 PM &nbsp;|&nbsp; Check-out: 11:00 AM</span>
+              </div>
+            </div>
+            <div class="map-embed">
+              <iframe
+                src="https://maps.google.com/maps?q=Fatehpur,Uttar Pradesh&output=embed"
+                width="100%"
+                height="220"
+                style="border:0;border-radius:12px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Hotel Location"
+              ></iframe>
+              <a href="https://share.google/731cJWajY5HgA0Dl2" target="_blank" rel="noreferrer" class="map-directions">
+                <i class="fas fa-directions"></i> Get Directions
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form animate-up delay-1" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <h3>Send Us a Message</h3>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Inquiry Type *</label>
+              <select id="service" name="service" required>
+                <option value="">Select...</option>
+                <option value="room">Room Booking</option>
+                <option value="banquet">Banquet / Party Hall</option>
+                <option value="restaurant">Restaurant Reservation</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkin">Check-in Date</label>
+                <input type="date" id="checkin" name="checkin" />
+              </div>
+              <div class="form-group">
+                <label for="checkout">Check-out Date</label>
+                <input type="date" id="checkout" name="checkout" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold full-width">
+              <i class="fas fa-paper-plane"></i> Send Inquiry
+            </button>
+            <p class="form-note">Or call/WhatsApp us directly at <a href="tel:+919236052765">+91 92360 52765</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-icon">K</span>
+          <h4>Kaushilya Hotel</h4>
+          <p>Premium hospitality in the heart of Fatehpur, UP. Your comfort is our pride.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/919236052765" target="_blank" rel="noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rooms">Rooms & Suites</a></li>
+            <li><a href="#restaurant">Restaurant</a></li>
+            <li><a href="#banquet">Banquet Hall</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#rooms">Room Booking</a></li>
+            <li><a href="#banquet">Wedding Venue</a></li>
+            <li><a href="#banquet">Corporate Events</a></li>
+            <li><a href="#restaurant">In-house Dining</a></li>
+            <li><a href="#contact">Event Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Contact</h5>
+          <p><i class="fas fa-map-marker-alt"></i> Fatehpur, Uttar Pradesh</p>
+          <p><i class="fas fa-phone-alt"></i> <a href="tel:+919236052765">+91 92360 52765</a></p>
+          <p><i class="fas fa-clock"></i> Check-in: 12:00 PM</p>
+          <p><i class="fas fa-clock"></i> Check-out: 11:00 AM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Kaushilya Hotel, Fatehpur. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/919236052765" class="wa-float" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <!-- Form Success Toast -->
+  <div id="toast" class="toast">
+    <i class="fas fa-check-circle"></i> Message sent! We'll contact you shortly.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
